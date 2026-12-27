@@ -1,0 +1,30 @@
+{
+  "q1_delivered_orders": 316981,
+  "q2_net_gmv_by_city": {
+    "Bengaluru": 32768928.7,
+    "Mumbai": 29750190.0,
+    "Gurugram": 17351666.92,
+    "Hyderabad": 17133019.82
+  },
+  "q3_night_share_pct": 16.89,
+  "q4_aov_night": 475.08,
+  "q4_aov_day": 575.3,
+  "q5_on_time_night_pct": 80.31,
+  "q5_on_time_day_pct": 66.58,
+  "q6_night_cm": -21.52,
+  "q6_day_cm": 97.17,
+  "q7_worst_city": "Hyderabad",
+  "q7_worst_city_cm": -52.14,
+  "q8_night_repeat_pct": 85.72,
+  "q9_refund_rate_night_pct": 0.0,
+  "q9_refund_rate_day_pct": 0.0,
+  "q10_dups_removed": 3702,
+  "q11_utc_rows": 102224,
+  "q12_exp_means": {
+    "control": 0.6501,
+    "free_delivery": 0.7467
+  },
+  "q12_lift_pct": 14.85,
+  "q12_welch_p_value": 1.6609750493178342e-10,
+  "unmatched_refund_total": 3374553.45
+}
