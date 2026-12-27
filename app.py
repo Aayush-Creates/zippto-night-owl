@@ -9,7 +9,7 @@ st.title("Zippto Night Owl — Unit Economics, Experiment & Bonus")
 
 @st.cache_data
 def load_data():
-    df = pd.read_csv("outputs/cleaned_orders.csv", low_memory=False)
+    df = pd.read_csv("outputs/cleaned_orders.csv.gz", low_memory=False)
     df["city_fixed"] = df["city_clean"].replace({"Gurgaon": "Gurugram"})
     with open("outputs/summary_metrics.json") as f:
         summary = json.load(f)
